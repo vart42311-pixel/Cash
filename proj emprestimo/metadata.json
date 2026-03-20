@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Crédito Inteligente",
+  "description": "Simulador de empréstimo no cartão com painel administrativo e integração com WhatsApp.",
+  "requestFramePermissions": []
+}
